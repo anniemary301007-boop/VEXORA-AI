@@ -1,0 +1,10 @@
+
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+chats*.json
+app_backup.py
+test_gemini.py
