@@ -1484,9 +1484,12 @@ if not st.session_state.authenticated:
                 else:
                     try:
                         response = supabase.auth.sign_up({
-                            "email": new_email.strip(),
-                            "password": new_password
-                        })
+    "email": new_email.strip(),
+    "password": new_password,
+    "options": {
+        "email_redirect_to": "https://vexora-ai-37vgc4ss6kctb6qykerig5.streamlit.app"
+    }
+})
 
                         if activate_user(response):
 
